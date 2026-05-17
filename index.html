@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Password Strength Checker</h1>
+            <div class="input-group">
+                <input type="password" id="passwordInput" placeholder="Type your password">
+                <button id="toggleBtn" class="icon-btn" aria-label="Show/Hide password">
+                    <span class="eye-icon">👁️</span>
+                </button>
+            </div>
+            <div class="strength-meter">
+                <div class="bar-bg">
+                    <div id="strengthBar" class="bar-fill"></div>
+                </div>
+                <p id="strengthLabel" class="label">Weak</p>
+            </div>
+            <div class="info-row">
+                <span id="charCount">0</span> / <span class="rule">6 – 10 chars medium</span>
+            </div>
+            <div id="bonusMessage" class="bonus"></div>
+            <ul id="suggestionsList" class="suggestions"></ul>
+        </div>
+        <div class="badge">By Stephen Roy
+            
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
